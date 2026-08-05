@@ -46,7 +46,6 @@ This project provides pick-and-place environments using both **Dense** and **Spa
 ```
 
 ---
-
 # Installation
 
 Clone the repository
@@ -57,6 +56,13 @@ git clone https://github.com/<YOUR_USERNAME>/rizon4s-mujoco-rl.git
 cd rizon4s-mujoco-rl
 ```
 
+Install
+
+```bash
+pip install -e .
+```
+
+---
 
 # Available Environments
 
